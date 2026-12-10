@@ -1,6 +1,6 @@
 # LMMCA
 
-PyTorch implementation of LMMCA for endpoint-only unsupervised 4D medical image interpolation.
+PyTorch implementation of [LMMCA for endpoint-only unsupervised 4D medical image interpolation](https://arxiv.org/abs/2610.40121).
 
 The model learns an online Oja spectral basis from a dense stationary velocity field, predicts whitened low-dimensional coordinates from multiscale encoder features, and reorients their embedding with a sample-conditioned Cayley rotation. A scaling-and-squaring integrator converts the predicted velocity into displacements. Intermediate images are reconstructed by bidirectionally warping and blending the endpoint images.
 
