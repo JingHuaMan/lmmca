@@ -34,7 +34,7 @@ def evaluate(model, loader, max_batches=None):
             if max_batches and i + 1 >= max_batches:
                 break
     result = {k: float(np.mean([x[k] for x in rows])) for k in ['mse', 'ssim', 'nmi']}
-    result['psnr_m'] = -10 * math.log10(max(result['mse'], 1e-15))
+    result['psnr'] = -10 * math.log10(max(result['mse'], 1e-15))
     return (result, rows)
 
 def run(phase):
